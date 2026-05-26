@@ -1,0 +1,6 @@
+django==5.1.4
+python-dotenv==1.0.1
+google-generativeai>=0.8.0
+google-api-python-client==2.143.0
+yt-dlp>=2026.3.17
+faster-whisper==1.0.3
