@@ -114,9 +114,4 @@ The app tries three methods in order:
 | Transcription | Faster-Whisper (base model) |
 | UI | Bootstrap 5 |
 
----
 
-## Reference
-
-Syed Mahbubul Huq and Basem Suleiman. 2025. *Content Filtering on YouTube: An LLM Approach for Detecting and Scoring Harmful Content.* WWW Companion '25, April 28–May 2, 2025, Sydney, NSW, Australia.  
-DOI: [10.1145/3701716.3718388](https://doi.org/10.1145/3701716.3718388)
